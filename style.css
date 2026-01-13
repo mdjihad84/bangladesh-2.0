@@ -45,3 +45,36 @@
   background-color: #006a50;
   color: #fff;
 }
+main {
+  width: 1280px;
+  margin: 0 auto;
+}
+/* == Hero section == */
+.hero-container {
+  display: flex;
+  gap: 64px;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #c6e4d6;
+  padding: 80px 59px;
+}
+.hero-item p {
+  font-size: 22px;
+  font-weight: 500;
+  color: #0e0e0e;
+}
+.hero-item h2 {
+  color: #0e0e0e;
+  font-size: 56px;
+  font-weight: 800;
+  margin: 16px 0 24px;
+  width: 664px;
+}
+.btn-primary {
+  padding: 17px 34px;
+  border-radius: 8px;
+  background-color: #006a50;
+  color: white;
+  font-size: 18px;
+  border: none;
+}
